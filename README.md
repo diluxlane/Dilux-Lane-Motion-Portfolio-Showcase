@@ -1,10 +1,10 @@
-# DILUX LANE
+# DILUX LANE — MOTION
 
-### Cinematic edits.
+### Stories in motion.
 
-A personal video-editing and videography portfolio presented by Zyberlane.
+A cinematic video editing, videography and visual storytelling portfolio.
 
-[Live Experience](https://dilux-lane-portfolio.vercel.app/) ·
+[Live Experience](https://dilux-lane-motion-portfolio-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
  
@@ -15,14 +15,14 @@ A personal video-editing and videography portfolio presented by Zyberlane.
 
 ## Overview
 
-Dilux Lane Portfolio is a responsive personal portfolio for video editing, videography and visual storytelling. Portfolio work sits in scroll-snap carousels with smooth motion, and a contact flow prepares a WhatsApp message for the visitor to review and send.
+DILUX LANE — MOTION is a responsive personal portfolio for video editing, videography and visual storytelling. Portfolio work sits in scroll-snap carousels with smooth motion, and a contact flow prepares a WhatsApp message for the visitor to review and send.
 
 ## Project Details
 
 | | |
 |---|---|
-| Project | Dilux Lane Video Portfolio |
-| Category | Personal portfolio |
+| Project | DILUX LANE — MOTION |
+| Category | Original personal portfolio |
 | Type | Original personal project |
 | Presented by | Zyberlane |
 | Status | Live |
@@ -53,7 +53,7 @@ Astro, Tailwind CSS and GSAP, with Playwright and axe-core checks. Static output
 
 Explore the project at:
 
-[Visit Website](https://dilux-lane-portfolio.vercel.app/)
+[Visit Website](https://dilux-lane-motion-portfolio-zyberlane.vercel.app/)
 
 ## Source Code
 
