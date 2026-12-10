@@ -68,8 +68,8 @@ through this showcase.
 
 ## Rights & Attribution
 
-- Dilux Lane is the owner and creator of this personal portfolio and its content.
-- Presentation: Dilux Lane / Zyberlane.
+- The owner is the creator of this personal portfolio and its content.
+- Presentation: Zyberlane.
 
 ---
 
