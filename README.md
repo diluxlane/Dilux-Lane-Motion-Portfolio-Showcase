@@ -4,6 +4,8 @@
 
 A cinematic video editing, videography and visual storytelling portfolio.
 
+This is an independent concept project, not a commercial product.
+
 [Live Experience](https://dilux-lane-motion-portfolio-zyberlane.vercel.app/) ·
 [Zyberlane](https://zyberlane.com)
 
